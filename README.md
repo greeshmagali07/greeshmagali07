@@ -44,7 +44,6 @@ A machine learning project that classifies SMS messages as **Spam** or **Not Spa
 **Built with:** `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Flask` `Gunicorn` `Render`
 
 🔗 [View Project](https://github.com/greeshmagali/spam-detector)
-🌐 [Live API](https://spam-detector-um9j.onrender.com/)
 
 ### 🛒 E-commerce Backend API
 
