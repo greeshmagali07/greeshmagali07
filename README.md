@@ -45,19 +45,19 @@ A machine learning project that classifies SMS messages as **Spam** or **Not Spa
 
 🔗 [View Project](https://github.com/greeshmagali/spam-detector)
 
-### 🛒 E-commerce Backend API
+### 📉 Telco Customer Churn Prediction
 
-A Flask-based backend for an online shopping platform, built to practice REST APIs, authentication, and database management.
+A machine learning project that predicts whether a telecom customer is likely to leave, built to practice data cleaning, analysis, and classification.
 
-* 🔐 User registration and login
-* 📦 Product and category management (full CRUD)
-* 🛍️ Cart functionality and order placement
-* 🧩 Modular structure using Flask Blueprints
+* 🧹 Data cleaning and preprocessing
+* 📊 Churn analysis with charts
+* 🤖 Logistic Regression and Random Forest model comparison
+* 🔮 Churn prediction for a new customer
 
-**Built with:** `Python` `Flask` `SQLite` `SQLAlchemy`
-**Next up:** payment gateway, admin APIs, product search and filtering
+**Built with:** `Python` `pandas` `scikit-learn` `Matplotlib` `Joblib`
+**Next up:** model tuning, threshold adjustment, simple web app
 
-🔗 [View Project](https://github.com/greeshmagali/ecommerce-backend)
+🔗 [View Project](https://github.com/greeshmagali/telco-churn-prediction)
 
 
 ---
