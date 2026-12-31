@@ -57,7 +57,7 @@ A machine learning project that predicts whether a telecom customer is likely to
 **Built with:** `Python` `pandas` `scikit-learn` `Matplotlib` `Joblib`
 **Next up:** model tuning, threshold adjustment, simple web app
 
-🔗 [View Project](https://github.com/greeshmagali/telco-churn-prediction)
+🔗 [View Project](https://github.com/greeshmagali07/telecom-churn)
 
 
 ---
