@@ -55,7 +55,6 @@ A Flask-based backend for an online shopping platform, built to practice REST AP
 * 🧩 Modular structure using Flask Blueprints
 
 **Built with:** `Python` `Flask` `SQLite` `SQLAlchemy`
-
 **Next up:** payment gateway, admin APIs, product search and filtering
 
 🔗 [View Project](https://github.com/greeshmagali/ecommerce-backend)
